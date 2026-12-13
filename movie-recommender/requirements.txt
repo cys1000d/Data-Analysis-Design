@@ -1,0 +1,27 @@
+# 依赖清单。安装方法：pip install -r requirements.txt
+# 版本固定为开发电脑上验证过的版本，换版本可能出现界面不兼容的情况。
+
+# 界面
+streamlit==1.68.0
+# 界面里的图表
+plotly==7.2.0
+
+# 数据处理
+pandas==2.3.3
+numpy==2.5.4
+openpyxl==3.1.5
+
+# 机器学习
+scikit-learn==1.9.1
+scipy==1.18.1
+
+# 网页请求与解析
+requests==2.34.2
+beautifulsoup4==4.15.0
+
+# 说明书用图
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# 运行测试代码
+pytest==8.4.2

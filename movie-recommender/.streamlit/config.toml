@@ -1,0 +1,17 @@
+# Streamlit 的配置：界面主题和服务器行为。
+
+[theme]
+base = "light"
+primaryColor = "#4C78A8"
+
+[browser]
+# 不向 Streamlit 官方发送使用统计
+gatherUsageStats = false
+
+[client]
+# 工具栏只保留主菜单，不显示"Deploy"（部署到 Streamlit 云端）按钮
+toolbarMode = "minimal"
+
+[server]
+# 只在本机提供服务，地址是 http://localhost:8501，局域网里的其他电脑访问不到
+address = "localhost"

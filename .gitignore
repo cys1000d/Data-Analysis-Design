@@ -1,0 +1,22 @@
+# Python 运行产生的文件
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Python 虚拟环境
+.venv/
+venv/
+env/
+
+# Streamlit 的密钥文件
+.streamlit/secrets.toml
+
+# 编辑器
+.vscode/
+.idea/
+
+# Windows 和 Office 产生的临时文件
+Thumbs.db
+desktop.ini
+~$*
